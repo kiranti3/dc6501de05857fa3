@@ -1,0 +1,302 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00292A26,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.55,0:00:08.32,Default,SUZUKI,0000,0000,0000,,Be a good girl.
+Dialogue: 0,0:00:10.43,0:00:11.75,Default,SUZUKI,0000,0000,0000,,Pet.
+Dialogue: 0,0:00:20.49,0:00:21.99,Default,KOTARO,0000,0000,0000,,And she's down!
+Dialogue: 0,0:00:21.99,0:00:23.70,Default,KOTARO,0000,0000,0000,,Impressive as always, Mr. Suzuki.
+Dialogue: 0,0:00:23.70,0:00:27.14,Default,KOTARO,0000,0000,0000,,The more pure they are, \Nthe sooner they fall to your skill.
+Dialogue: 0,0:00:27.14,0:00:30.80,Default,KOTARO,0000,0000,0000,,Your purity backfired this time, elf woman.
+Dialogue: 0,0:00:31.33,0:00:34.28,Default,TAMA,0000,0000,0000,,Hey! What did you do to Annette?!
+Dialogue: 0,0:00:34.89,0:00:36.45,Default,KOTARO,0000,0000,0000,,It's too late.
+Dialogue: 0,0:00:36.45,0:00:41.51,Default,KOTARO,0000,0000,0000,,Mr. Suzuki's skill unconditionally \Nturns anyone he pets into his slave.
+Dialogue: 0,0:00:41.84,0:00:43.61,Default,TAMA,0000,0000,0000,,It does what?
+Dialogue: 0,0:00:47.91,0:00:49.66,Default,TAMA,0000,0000,0000,,Dispel it this instant!
+Dialogue: 0,0:00:49.66,0:00:52.23,Default,KOTARO,0000,0000,0000,,Eek! Violence is wrong!
+Dialogue: 0,0:00:53.63,0:00:55.99,Default,SUZUKI,0000,0000,0000,,Calm yourself, alley cat.
+Dialogue: 0,0:00:59.43,0:01:02.54,Default,KOTARO,0000,0000,0000,,Whew. Thanks, Suzuki-san.
+Dialogue: 0,0:01:04.23,0:01:10.39,Default,SUZUKI,0000,0000,0000,,No human or monster can resist \Nmy overpowered skill "Pet"!
+Dialogue: 0,0:01:13.34,0:01:15.56,Default,YSHA,0000,0000,0000,,That's enough, Suzuki!
+Dialogue: 0,0:01:16.20,0:01:17.76,Default,SUZUKI,0000,0000,0000,,Oh, it's you, Ysha.
+Dialogue: 0,0:01:18.01,0:01:22.17,Default,YSHA,0000,0000,0000,,I don't recall teaching you \Nto use your Gift that way.
+Dialogue: 0,0:01:23.81,0:01:27.59,Default,YSHA,0000,0000,0000,,The town of Veil will never surrender to you!
+Dialogue: 0,0:01:27.59,0:01:29.90,Default,MAN A,0000,0000,0000,,Yeah! Ms. Ysha is right!
+Dialogue: 0,0:01:29.90,0:01:31.94,Default,MAN B,0000,0000,0000,,We're not gonna obey you!
+Dialogue: 0,0:01:31.94,0:01:32.62,Default,MOB,0000,0000,0000,,Yeah!
+Dialogue: 0,0:01:32.62,0:01:33.88,Default,MOB,0000,0000,0000,,Get your head out of your ass!
+Dialogue: 0,0:01:33.88,0:01:35.02,Default,SUZUKI,0000,0000,0000,,Is that right?
+Dialogue: 0,0:01:35.33,0:01:41.50,Default,SUZUKI,0000,0000,0000,,Then I shall destroy your town \Ncompletely and build a new kingdom.
+Dialogue: 0,0:01:41.50,0:01:44.21,Default,SUZUKI,0000,0000,0000,,Run them down, my pets!
+Dialogue: 0,0:01:47.13,0:01:48.84,Default,VILLAGER,0000,0000,0000,,Help!
+Dialogue: 0,0:01:49.18,0:01:50.60,Default,YSHA,0000,0000,0000,,You bastard...
+Dialogue: 0,0:01:51.00,0:01:53.82,Default,SUZUKI,0000,0000,0000,,Don't call me that.
+Dialogue: 0,0:01:53.82,0:01:58.26,Default,SUZUKI,0000,0000,0000,,Call me "hero" like you did when we first met.
+Dialogue: 0,0:01:59.84,0:02:01.01,Default,YSHA,0000,0000,0000,,Wait, Suzuki!
+Dialogue: 0,0:02:01.32,0:02:02.85,Default,SUZUKI,0000,0000,0000,,You should be happy, Ysha.
+Dialogue: 0,0:02:02.85,0:02:06.71,Default,SUZUKI,0000,0000,0000,,I shall use your church as my castle.
+Dialogue: 0,0:02:08.41,0:02:09.93,Default,YSHA,0000,0000,0000,,Damn it.
+Dialogue: 0,0:03:32.92,0:03:36.42,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:03:36.42,0:03:37.72,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:03:37.72,0:03:41.01,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:03:58.37,0:04:00.93,Default,SENSEI,0000,0000,0000,,Annette was right.
+Dialogue: 0,0:04:00.93,0:04:05.67,Default,SENSEI,0000,0000,0000,,There's no telling when or \Nby whom we'll be attacked.
+Dialogue: 0,0:04:14.00,0:04:16.39,Default,SENSEI,0000,0000,0000,,Have you had enough?
+Dialogue: 0,0:04:22.95,0:04:23.93,Poetry,SIGN,0000,0000,0000,,{\pos(400,85)\fs24}Beware of Wildcat
+Dialogue: 0,0:04:31.62,0:04:33.59,Default,YSHA,0000,0000,0000,,D-Damn it...
+Dialogue: 0,0:04:34.24,0:04:36.42,Default,SENSEI,0000,0000,0000,,Hello. We meet again.
+Dialogue: 0,0:04:36.42,0:04:37.98,Default,YSHA,0000,0000,0000,,Oh, it's you.
+Dialogue: 0,0:04:37.98,0:04:41.37,Default,YSHA,0000,0000,0000,,You see? That's what Other \NWorlders are really like.
+Dialogue: 0,0:04:41.81,0:04:45.42,Default,YSHA,0000,0000,0000,,Not only did he use his Gift \Nfor his selfish desires,
+Dialogue: 0,0:04:45.42,0:04:49.07,Default,YSHA,0000,0000,0000,,but now his greed has become completely \Nunstoppable and he's lost control.
+Dialogue: 0,0:04:49.55,0:04:54.02,Default,YSHA,0000,0000,0000,,Suzuki wasn't like that \Nwhen he came to this world.
+Dialogue: 0,0:04:54.35,0:04:57.47,Default,YSHA,0000,0000,0000,,He was a quiet, weak-willed man.
+Dialogue: 0,0:05:03.04,0:05:04.30,Default,SENSEI,0000,0000,0000,,I see.
+Dialogue: 0,0:05:04.30,0:05:06.83,Default,YSHA,0000,0000,0000,,Why are you taking notes?
+Dialogue: 0,0:05:08.19,0:05:10.14,Default,SENSEI,0000,0000,0000,,How truly interesting.
+Dialogue: 0,0:05:10.14,0:05:14.29,Default,SENSEI,0000,0000,0000,,He's exactly the kind of man \Nwho excites my sensitivities.
+Dialogue: 0,0:05:15.74,0:05:17.11,Default,SENSEI,0000,0000,0000,,Where is he now?
+Dialogue: 0,0:05:17.46,0:05:19.79,Default,YSHA,0000,0000,0000,,He headed toward the church.
+Dialogue: 0,0:05:19.79,0:05:23.33,Default,SENSEI,0000,0000,0000,,I see. Look after Tama, please.
+Dialogue: 0,0:05:23.33,0:05:24.10,Default,YSHA,0000,0000,0000,,Wait!
+Dialogue: 0,0:05:24.10,0:05:26.36,Default,YSHA,0000,0000,0000,,You don't have a Gift, do you?
+Dialogue: 0,0:05:26.36,0:05:27.72,Default,YSHA,0000,0000,0000,,What are you going to do?
+Dialogue: 0,0:05:33.63,0:05:39.67,Default,SENSEI,0000,0000,0000,,I have a feeling I'll finally be \Nable to write my masterpiece.
+Dialogue: 0,0:05:41.69,0:05:43.66,Default,YSHA,0000,0000,0000,,W-Wait, Sensei.
+Dialogue: 0,0:05:44.15,0:05:45.85,Default,YSHA,0000,0000,0000,,I'll go with you.
+Dialogue: 0,0:05:51.78,0:05:54.97,Default,SENSEI,0000,0000,0000,,Isn't this exciting, Ysha?
+Dialogue: 0,0:05:54.97,0:05:57.16,Default,YSHA,0000,0000,0000,,How can you be so carefree?
+Dialogue: 0,0:05:57.54,0:06:00.06,Default,YSHA,0000,0000,0000,,You saw his power.
+Dialogue: 0,0:06:00.06,0:06:04.62,Default,YSHA,0000,0000,0000,,You don't stand a chance against a Gifted \NOther Worlder in an honest fight.
+Dialogue: 0,0:06:05.09,0:06:10.89,Default,YSHA,0000,0000,0000,,If you open that door without a plan, \Nhis beasts will tear you apart.
+Dialogue: 0,0:06:12.62,0:06:13.84,Italics,YSHA/ID,0000,0000,0000,,That's...
+Dialogue: 0,0:06:14.38,0:06:17.94,Italics,YSHA/ID,0000,0000,0000,,I see. So he does have a plan.
+Dialogue: 0,0:06:17.94,0:06:21.26,Default,YSHA,0000,0000,0000,,All right. Use that bottle of poison \Nto reduce the number of—
+Dialogue: 0,0:06:23.66,0:06:26.57,Default,YSHA,0000,0000,0000,,Looks like we'll have \Nto catch him off-guard!
+Dialogue: 0,0:06:27.50,0:06:30.76,Default,YSHA,0000,0000,0000,,Stay low and follow me. \NThere's a back door over—
+Dialogue: 0,0:06:32.50,0:06:33.74,Default,SENSEI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:06:34.26,0:06:37.20,Italics,YSHA/ID,0000,0000,0000,,This is why I hate Other Worlders!
+Dialogue: 0,0:06:40.02,0:06:41.38,Default,YSHA,0000,0000,0000,,Suzuki...
+Dialogue: 0,0:06:41.38,0:06:45.34,Default,SUZUKI,0000,0000,0000,,Ah, Ysha. Did you request that man's help?
+Dialogue: 0,0:06:46.35,0:06:48.35,Default,SENSEI,0000,0000,0000,,Hello. Nice to meet you.
+Dialogue: 0,0:06:48.78,0:06:51.59,Default,SENSEI,0000,0000,0000,,I'm someone who's interested in you.
+Dialogue: 0,0:06:52.83,0:06:56.61,Default,SENSEI,0000,0000,0000,,I'd like to base a novel on you.
+Dialogue: 0,0:06:56.61,0:06:59.20,Default,KOTARO,0000,0000,0000,,What? A novel?
+Dialogue: 0,0:06:59.20,0:07:00.31,Default,SUZUKI,0000,0000,0000,,I see.
+Dialogue: 0,0:07:00.31,0:07:06.56,Default,SUZUKI,0000,0000,0000,,You wish to write the heroic tale of Suzuki \Nthe Hero conquering another world.
+Dialogue: 0,0:07:06.56,0:07:08.03,Default,SENSEI,0000,0000,0000,,No.
+Dialogue: 0,0:07:08.51,0:07:13.88,Default,SENSEI,0000,0000,0000,,A man gains more power than he deserves \Nand falls to his own greed.
+Dialogue: 0,0:07:14.33,0:07:20.12,Default,SENSEI,0000,0000,0000,,I am intrigued by your \Nprofoundly human experience.
+Dialogue: 0,0:07:20.12,0:07:24.08,Default,KOTARO,0000,0000,0000,,Huh? Suzuki-san, \Nwhat's he talking about?
+Dialogue: 0,0:07:24.97,0:07:26.09,Default,SUZUKI,0000,0000,0000,,Very well.
+Dialogue: 0,0:07:27.42,0:07:31.26,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(154,282)}A pack of stray \Nwolves appeared.
+Dialogue: 0,0:07:27.88,0:07:31.27,Default-Top,SUZUKI,0000,0000,0000,,You will die for insulting this hero.
+Dialogue: 0,0:07:33.33,0:07:35.93,Default,SUZUKI,0000,0000,0000,,Kill him, my pets.
+Dialogue: 0,0:07:36.37,0:07:37.38,Default,YSHA,0000,0000,0000,,Be careful!
+Dialogue: 0,0:07:38.41,0:07:39.35,Default,YSHA,0000,0000,0000,,Hey!
+Dialogue: 0,0:07:39.35,0:07:41.19,Default,YSHA,0000,0000,0000,,Stand back, fool!
+Dialogue: 0,0:07:41.19,0:07:42.72,Default,YSHA,0000,0000,0000,,Pointed ray of light!
+Dialogue: 0,0:07:43.10,0:07:44.18,Default,YSHA,0000,0000,0000,,Billaim!
+Dialogue: 0,0:07:49.68,0:07:50.86,Default,YSHA,0000,0000,0000,,Damn it!
+Dialogue: 0,0:07:52.06,0:07:53.92,Default,SUZUKI,0000,0000,0000,,Time to finish this.
+Dialogue: 0,0:07:53.92,0:07:55.21,Default,SUZUKI,0000,0000,0000,,Burn them to death.
+Dialogue: 0,0:07:57.13,0:07:58.96,Default,YSHA,0000,0000,0000,,This is bad! They're aiming for you!
+Dialogue: 0,0:07:58.96,0:07:59.83,Default,YSHA,0000,0000,0000,,Take cover!
+Dialogue: 0,0:08:02.73,0:08:04.26,Default,YSHA,0000,0000,0000,,Sensei!
+Dialogue: 0,0:08:07.56,0:08:08.39,Default,KOTARO,0000,0000,0000,,What?!
+Dialogue: 0,0:08:08.39,0:08:10.35,Default,KOTARO,0000,0000,0000,,Whoa, whoa, whoa!
+Dialogue: 0,0:08:13.66,0:08:16.96,Default,SENSEI,0000,0000,0000,,So it was you, Melos. Thank you.
+Dialogue: 0,0:08:19.59,0:08:22.34,Flashback,ANNETTE,0000,0000,0000,,It even deflects novice-level spells.
+Dialogue: 0,0:08:23.01,0:08:24.43,Default,SENSEI,0000,0000,0000,,I see.
+Dialogue: 0,0:08:24.43,0:08:28.11,Default,KOTARO,0000,0000,0000,,Hot, hot! Hot, hot! Hot, hot!
+Dialogue: 0,0:08:28.11,0:08:29.80,Default,KOTARO,0000,0000,0000,,This is bad, Suzuki-san!
+Dialogue: 0,0:08:29.80,0:08:30.88,Default,KOTARO,0000,0000,0000,,We're out of options!
+Dialogue: 0,0:08:30.88,0:08:32.37,Default,SUZUKI,0000,0000,0000,,Stay calm, Kotaro.
+Dialogue: 0,0:08:33.32,0:08:36.78,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(515,290)\bord3}A great wolf \Nhas appeared.
+Dialogue: 0,0:08:33.49,0:08:36.77,Default-Top,SUZUKI,0000,0000,0000,,I still have my number one pet.
+Dialogue: 0,0:08:37.11,0:08:40.75,Default,SUZUKI,0000,0000,0000,,Be careful. The instant this thing bites you...
+Dialogue: 0,0:08:42.31,0:08:44.30,Default,SUZUKI,0000,0000,0000,,you're dead.
+Dialogue: 0,0:08:55.53,0:09:01.40,Default,SENSEI,0000,0000,0000,,Good grief. Dogs should be kept \Nchained up at all times.
+Dialogue: 0,0:09:01.72,0:09:04.84,Italics-Top,SYSTEM VOICE,0000,0000,0000,,600 damage inflicted by Sensei's poison.
+Dialogue: 0,0:09:04.11,0:09:07.21,Default,KOTARO,0000,0000,0000,,I-It died instantly!
+Dialogue: 0,0:09:05.21,0:09:07.56,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Sensei has defeated the great wolf.
+Dialogue: 0,0:09:07.83,0:09:10.38,Default,YSHA,0000,0000,0000,,You infused your own body with poison?
+Dialogue: 0,0:09:10.38,0:09:12.70,Default,YSHA,0000,0000,0000,,You're unbelievable.
+Dialogue: 0,0:09:14.36,0:09:16.50,Default,KOTARO,0000,0000,0000,,N-No!
+Dialogue: 0,0:09:18.15,0:09:19.19,Default,SUZUKI,0000,0000,0000,,Coward.
+Dialogue: 0,0:09:20.41,0:09:23.59,Default,YSHA,0000,0000,0000,,Come on, Suzuki. Give yourself up.
+Dialogue: 0,0:09:25.30,0:09:27.82,Default,SUZUKI,0000,0000,0000,,No, I'm not done yet.
+Dialogue: 0,0:09:31.03,0:09:35.05,Default,SUZUKI,0000,0000,0000,,Trump cards are meant to be \Nheld until the end, right?
+Dialogue: 0,0:09:35.93,0:09:37.50,Default,YSHA,0000,0000,0000,,Annette!
+Dialogue: 0,0:09:37.93,0:09:40.47,Default,SUZUKI,0000,0000,0000,,Kill them, elf woman.
+Dialogue: 0,0:09:44.21,0:09:46.07,Default,YSHA,0000,0000,0000,,Don't do this, Annette!
+Dialogue: 0,0:09:58.36,0:10:00.86,Default,YSHA,0000,0000,0000,,We can't fight Annette.
+Dialogue: 0,0:10:00.86,0:10:02.62,Default,YSHA,0000,0000,0000,,We should retreat for now, Sensei.
+Dialogue: 0,0:10:07.18,0:10:12.84,Default,SENSEI,0000,0000,0000,,Annette-kun isn't as weak as you think.
+Dialogue: 0,0:10:13.89,0:10:15.21,Default,SUZUKI,0000,0000,0000,,You fool!
+Dialogue: 0,0:10:15.21,0:10:19.48,Default,SUZUKI,0000,0000,0000,,Once someone has been affected by my \Noverpowered skill "Pet," it can't be dispelled!
+Dialogue: 0,0:10:19.48,0:10:22.92,Default,SUZUKI,0000,0000,0000,,That woman will live as my slave \Nfor the rest of her life!
+Dialogue: 0,0:10:23.73,0:10:27.09,Default,SENSEI,0000,0000,0000,,That's for her to decide.
+Dialogue: 0,0:10:27.67,0:10:31.14,Default,SENSEI,0000,0000,0000,,You have no say in the matter.
+Dialogue: 0,0:10:36.06,0:10:40.07,Default,SENSEI,0000,0000,0000,,I know you aren't a bird in a cage.
+Dialogue: 0,0:10:40.69,0:10:43.27,Default,SENSEI,0000,0000,0000,,Isn't that right, Annette-kun?
+Dialogue: 0,0:10:54.93,0:10:59.35,Default,SUZUKI,0000,0000,0000,,What's wrong? Kill that man, elf woman!
+Dialogue: 0,0:10:59.35,0:11:01.79,Default,SUZUKI,0000,0000,0000,,What are you doing?!
+Dialogue: 0,0:11:01.79,0:11:04.51,Default,SUZUKI,0000,0000,0000,,Your master is ordering you to kill him!
+Dialogue: 0,0:11:57.75,0:11:59.93,Default,ANNETTE,0000,0000,0000,,Sensei...
+Dialogue: 0,0:12:01.24,0:12:02.17,Default,SENSEI,0000,0000,0000,,Hi there.
+Dialogue: 0,0:12:05.91,0:12:08.33,Default,SENSEI,0000,0000,0000,,Could you treat her wounds, Ysha-kun?
+Dialogue: 0,0:12:08.33,0:12:09.57,Default,YSHA,0000,0000,0000,,R-Right.
+Dialogue: 0,0:12:15.70,0:12:20.12,Flashback_Italics,SENSEI,0000,0000,0000,,Annette-kun isn't as weak as you think.
+Dialogue: 0,0:12:20.65,0:12:21.91,Default,YSHA,0000,0000,0000,,Annette...
+Dialogue: 0,0:12:23.61,0:12:27.12,Default,SUZUKI,0000,0000,0000,,M-My overpowered skill...
+Dialogue: 0,0:12:39.55,0:12:40.86,Default,YSHA,0000,0000,0000,,Suzuki?!
+Dialogue: 0,0:12:46.33,0:12:49.57,Default,SENSEI,0000,0000,0000,,Don't kill yourself.
+Dialogue: 0,0:12:50.01,0:12:51.95,Default,SUZUKI,0000,0000,0000,,Wh-What are you...
+Dialogue: 0,0:12:52.77,0:12:54.39,Default,SENSEI,0000,0000,0000,,Didn't I tell you?
+Dialogue: 0,0:12:54.79,0:12:59.22,Default,SENSEI,0000,0000,0000,,I'm in the middle of \Nwriting a book about you.
+Dialogue: 0,0:13:00.03,0:13:01.26,Default,SUZUKI,0000,0000,0000,,H-Huh?
+Dialogue: 0,0:13:01.26,0:13:04.48,Default,SENSEI,0000,0000,0000,,I can't allow you to end the story early.
+Dialogue: 0,0:13:05.22,0:13:11.93,Default,SENSEI,0000,0000,0000,,Now, tell me your story.
+Dialogue: 0,0:13:13.33,0:13:17.22,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:13:13.79,0:13:17.17,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(325,188)}Don't Kill \NYourself
+Dialogue: 0,0:13:17.17,0:13:18.09,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(325,188)}Don't Kill \NYourself
+Dialogue: 0,0:13:17.22,0:13:18.09,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:13:22.24,0:13:24.36,Default,SENSEI,0000,0000,0000,,Now, tell me...
+Dialogue: 0,0:13:26.55,0:13:29.75,Default,SENSEI,0000,0000,0000,,your story.
+Dialogue: 0,0:13:31.34,0:13:33.20,Flashback,STUDENT A,0000,0000,0000,,Hey, Pochi-kun.
+Dialogue: 0,0:13:33.20,0:13:36.62,Flashback,STUDENT A,0000,0000,0000,,Didn't I tell you to come \Nback in ten minutes?
+Dialogue: 0,0:13:37.76,0:13:41.29,Flashback,STUDENT B,0000,0000,0000,,Stupid dogs need to be disciplined.
+Dialogue: 0,0:13:43.36,0:13:48.38,Italics,SUZUKI/ID,0000,0000,0000,,I was always timid, and stronger \Nguys always made me their pet.
+Dialogue: 0,0:13:51.78,0:13:56.23,Italics,SUZUKI/ID,0000,0000,0000,,I thought about dying countless times, but...
+Dialogue: 0,0:13:57.34,0:14:00.95,Italics,SUZUKI/ID,0000,0000,0000,,I didn't even have the courage to do that.
+Dialogue: 0,0:14:08.28,0:14:11.62,Flashback,MAN,0000,0000,0000,,You're in the way, brat! Sheesh.
+Dialogue: 0,0:14:26.48,0:14:31.73,Flashback,YSHA,0000,0000,0000,,Suzuki the Hero, \Nwelcome to Zauberberg.
+Dialogue: 0,0:14:31.73,0:14:35.48,Flashback,YSHA,0000,0000,0000,,You have been chosen to save this world.
+Dialogue: 0,0:14:35.75,0:14:40.51,Flashback,YSHA,0000,0000,0000,,You must use the Gift granted to you \Nto defeat the Wrathful Dark Lord.
+Dialogue: 0,0:14:41.29,0:14:42.47,Flashback,SUZUKI,0000,0000,0000,,Me?
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\frz11.64\pos(242,57)}Skill
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\frz12.68\pos(265,90)}Total Obedience
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\pos(256,205)\frz12.78}(Pet)
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\bord2\c&HF8F1F2&\3c&H1C170D&\frz10.52\pos(11,54)}Suzuki\NProfession: Adventurer\NSex: Male
+Dialogue: 0,0:15:02.81,0:15:05.75,Flashback,SUZUKI,0000,0000,0000,,So this is my power...
+Dialogue: 0,0:15:16.55,0:15:18.24,Flashback,VILLAGER,0000,0000,0000,,Speak of the devil.
+Dialogue: 0,0:15:18.24,0:15:19.31,Flashback,VILLAGER,0000,0000,0000,,Look.
+Dialogue: 0,0:15:25.40,0:15:27.24,Flashback,MAN,0000,0000,0000,,You're in the way, Other Worlder!
+Dialogue: 0,0:15:27.24,0:15:29.13,Flashback,MAN,0000,0000,0000,,You're in the way, brat!
+Dialogue: 0,0:15:34.51,0:15:38.22,Italics,SUZUKI,0000,0000,0000,,Someone who suffered constant \Nfailures in his old world
+Dialogue: 0,0:15:38.22,0:15:41.75,Italics,SUZUKI,0000,0000,0000,,was suddenly granted power and made a hero.
+Dialogue: 0,0:15:41.99,0:15:45.25,Italics,SUZUKI,0000,0000,0000,,Do you really believe he'd \Nsave an alien world?
+Dialogue: 0,0:15:47.19,0:15:51.41,Default,SUZUKI,0000,0000,0000,,Not that I could even commit evil properly.
+Dialogue: 0,0:15:51.94,0:15:59.40,Default,SUZUKI,0000,0000,0000,,No matter what world I inhabit, \NI'm just a weak-willed nobody.
+Dialogue: 0,0:16:01.51,0:16:03.05,Default,YSHA,0000,0000,0000,,Suzuki...
+Dialogue: 0,0:16:03.81,0:16:05.51,Default,SENSEI,0000,0000,0000,,Marvelous.
+Dialogue: 0,0:16:11.17,0:16:16.57,Default,SENSEI,0000,0000,0000,,My novel based on you \Nis finally complete.
+Dialogue: 0,0:16:16.90,0:16:24.67,Default,SENSEI,0000,0000,0000,,It is the story of a miserable man who, \Ndespite hoping to live as a hero in this world,
+Dialogue: 0,0:16:24.67,0:16:30.58,Default,SENSEI,0000,0000,0000,,could become neither a hero nor \Na villain due to his own weakness.
+Dialogue: 0,0:16:30.58,0:16:33.89,Default,SENSEI,0000,0000,0000,,I call it "No Longer Heroic."
+Dialogue: 0,0:16:35.28,0:16:36.26,Default,SENSEI,0000,0000,0000,,No...
+Dialogue: 0,0:16:36.35,0:16:38.72,Poetry,SIGN,0000,0000,0000,,{\an7\c&H100556&}No Longer \NAllowed in \NAnother World
+Dialogue: 0,0:16:39.74,0:16:42.08,Default,SENSEI,0000,0000,0000,,"No Longer Allowed in Another World."
+Dialogue: 0,0:16:50.19,0:16:52.46,Default,SENSEI,0000,0000,0000,,Thank you, Suzuki-kun.
+Dialogue: 0,0:16:53.14,0:16:59.07,Default,SENSEI,0000,0000,0000,,Because of you, I was finally able to write \Nsomething I was satisfied with again.
+Dialogue: 0,0:16:59.65,0:17:07.22,Default,SENSEI,0000,0000,0000,,But unfortunately, this cannot \Nbe called a masterpiece.
+Dialogue: 0,0:17:21.27,0:17:24.33,Default,ANNETTE,0000,0000,0000,,Is that a magic circle for \Nsummoning an Other Worlder?
+Dialogue: 0,0:17:24.33,0:17:25.82,Default,YSHA,0000,0000,0000,,Why did it show up here now?
+Dialogue: 0,0:17:30.80,0:17:34.40,Default,ANNETTE,0000,0000,0000,,The power of teleportation \Nis flowing back into it.
+Dialogue: 0,0:17:53.72,0:17:55.56,Default,YSHA,0000,0000,0000,,I-Impossible!
+Dialogue: 0,0:17:55.87,0:18:00.45,Default,YSHA,0000,0000,0000,,Did it send the Other Worlder \Nback to his own world?
+Dialogue: 0,0:18:00.45,0:18:02.58,Default,ANNETTE,0000,0000,0000,,Ysha, look at this.
+Dialogue: 0,0:18:03.32,0:18:07.80,Default,ANNETTE,0000,0000,0000,,Sensei definitely didn't have \Na Gift before, but now...
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\pos(441,56)}Skill
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\pos(434,130)}Writing
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(429,232)}(Storyteller)
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(112,205)}Poison
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(102,264)}(Calmotin)
+Dialogue: 0,0:18:11.73,0:18:19.44,Italics,YSHA/ID,0000,0000,0000,,This is probably a special skill that only \Nactivates against certain targets: Other Worlders.
+Dialogue: 0,0:18:19.44,0:18:24.91,Italics,YSHA/ID,0000,0000,0000,,Does that mean Sensei was brought to \Nthis world to fight Other Worlders?
+Dialogue: 0,0:18:30.70,0:18:33.94,Default,SENSEI,0000,0000,0000,,I failed to write my masterpiece again.
+Dialogue: 0,0:18:36.89,0:18:42.43,Default,SENSEI,0000,0000,0000,,Will I find anyone else to \Nexcite my sensitivities?
+Dialogue: 0,0:18:43.81,0:18:46.78,Italics,YSHA/ID,0000,0000,0000,,Who exactly is this man?
+Dialogue: 0,0:18:48.09,0:18:51.17,Default,SENSEI,0000,0000,0000,,Oh? Where did Suzuki-kun go?
+Dialogue: 0,0:18:51.17,0:18:55.28,Default,ANNETTE,0000,0000,0000,,Y-You just sent him back to his world.
+Dialogue: 0,0:18:59.15,0:19:01.61,Default,VILLAGER A,0000,0000,0000,,The monsters are leaving?
+Dialogue: 0,0:19:01.61,0:19:03.69,Default,VILLAGER B,0000,0000,0000,,H-Have we been spared?
+Dialogue: 0,0:19:05.58,0:19:08.12,Poetry,SIGN,0000,0000,0000,,{\an8\bord2\pos(319,11)\3c&HC3D9E2&\c&H000000&}Beware of Wildcat
+Dialogue: 0,0:19:10.74,0:19:15.39,Default,TAMA,0000,0000,0000,,Hey! Why was I inside a barrel?!
+Dialogue: 0,0:19:19.61,0:19:22.92,Default,YSHA,0000,0000,0000,,Here, Sensei. I brought \Nthe item you asked for.
+Dialogue: 0,0:19:23.42,0:19:26.76,Default,SENSEI,0000,0000,0000,,Thank you, Ysha-kun.
+Dialogue: 0,0:19:28.16,0:19:31.01,Default,SENSEI,0000,0000,0000,,It's exactly what I requested.
+Dialogue: 0,0:19:31.01,0:19:33.43,Default,YSHA,0000,0000,0000,,I-I'm glad to hear that.
+Dialogue: 0,0:19:33.43,0:19:36.81,Default,ANNETTE,0000,0000,0000,,Ysha, thank you so much for all your help.
+Dialogue: 0,0:19:37.33,0:19:38.35,Default,YSHA,0000,0000,0000,,Annette.
+Dialogue: 0,0:19:39.52,0:19:40.81,Default,YSHA,0000,0000,0000,,Do you have a moment?
+Dialogue: 0,0:19:44.15,0:19:49.69,Default,YSHA,0000,0000,0000,,It's possible Sensei has an important role \Nto fulfill in the future of this world.
+Dialogue: 0,0:19:50.35,0:19:53.15,Default,YSHA,0000,0000,0000,,Your journey will be \Ndifficult and dangerous.
+Dialogue: 0,0:19:55.04,0:19:56.47,Default,ANNETTE,0000,0000,0000,,Regardless, I—
+Dialogue: 0,0:19:56.47,0:19:57.81,Default,YSHA,0000,0000,0000,,So, Annette...
+Dialogue: 0,0:19:58.78,0:20:02.63,Default,YSHA,0000,0000,0000,,You must support him. I know you can do it.
+Dialogue: 0,0:20:04.52,0:20:05.44,Default,ANNETTE,0000,0000,0000,,Of course!
+Dialogue: 0,0:20:08.30,0:20:10.01,Default,TAMA,0000,0000,0000,,Shall we go?
+Dialogue: 0,0:20:10.32,0:20:11.23,Default,ANNETTE,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:12.86,0:20:14.23,Default,YSHA,0000,0000,0000,,Hey, Sensei.
+Dialogue: 0,0:20:14.63,0:20:16.53,Default,YSHA,0000,0000,0000,,About Suzuki...
+Dialogue: 0,0:20:16.96,0:20:27.78,Default,YSHA,0000,0000,0000,,Did he turn out that way because this world \Ngranted him more power than he deserved?
+Dialogue: 0,0:20:30.57,0:20:32.09,Default,SENSEI,0000,0000,0000,,Who knows?
+Dialogue: 0,0:20:33.05,0:20:40.97,Default,YSHA,0000,0000,0000,,Will he return to his own world \Nand live a miserable life again?
+Dialogue: 0,0:20:41.59,0:20:48.82,Default,SENSEI,0000,0000,0000,,It's true that the story of Suzuki \Nthe Hero in this world has ended.
+Dialogue: 0,0:20:48.82,0:20:54.41,Default,SENSEI,0000,0000,0000,,But his story in his own world has not.
+Dialogue: 0,0:20:55.48,0:21:01.00,Default,SENSEI,0000,0000,0000,,It's up to him whether it \Nbecomes a masterpiece or not.
+Dialogue: 0,0:21:04.70,0:21:07.71,Default,YSHA,0000,0000,0000,,Yes, you're right.
+Dialogue: 0,0:22:45.44,0:22:47.42,Default,SHOPKEEPER,0000,0000,0000,,I've looked over your résumé.
+Dialogue: 0,0:22:48.18,0:22:53.41,Default,SHOPKEEPER,0000,0000,0000,,You dropped out of school, huh?
+Dialogue: 0,0:22:54.81,0:22:57.61,Default,SHOPKEEPER,0000,0000,0000,,May I ask why?
+Dialogue: 0,0:23:05.92,0:23:07.26,Default,SHOPKEEPER,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:23:08.42,0:23:11.07,Default,SHOPKEEPER,0000,0000,0000,,Sorry if it's hard for you to talk about.
+Dialogue: 0,0:23:11.07,0:23:12.43,Default,SUZUKI,0000,0000,0000,,N-No, um...
+Dialogue: 0,0:23:12.43,0:23:14.80,Default,SHOPKEEPER,0000,0000,0000,,Well, you start tomorrow.
+Dialogue: 0,0:23:15.41,0:23:16.35,Default,SUZUKI,0000,0000,0000,,Okay.
+Dialogue: 0,0:23:36.31,0:23:39.93,Poetry,SIGN,0000,0000,0000,,{\bord2\3c&HEBE9E6&}To Be Continued
+
+ 

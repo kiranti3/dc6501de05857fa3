@@ -1,0 +1,82 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,1,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+Style: pink,Arial,24,&H14C088F5,&H008B3081,&H2D6328AC,&H20000000,0,0,0,0,100,100,1,0,1,1,0,9,0020,0020,0115,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:03:32.92,0:03:36.42,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:03:36.42,0:03:37.72,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:03:37.72,0:03:41.01,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:04:22.95,0:04:24.16,Poetry,SIGN,0000,0000,0000,,{\pos(400,85)\fad(1,300)\fs24}Beware of Wildcat
+Dialogue: 0,0:07:27.42,0:07:31.26,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(159,288)}A pack of stray \Nwolves appeared.
+Dialogue: 0,0:08:33.32,0:08:36.78,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1\pos(433,210)}m 0 0 l 95 0 95 40 0 40
+Dialogue: 1,0:08:33.32,0:08:36.78,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(480,216)}A great wolf \Nhas appeared.
+Dialogue: 0,0:13:13.31,0:13:17.20,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:13:13.82,0:13:17.20,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}Don't Kill \NYourself
+Dialogue: 0,0:13:17.20,0:13:18.03,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}Don't Kill \NYourself
+Dialogue: 0,0:13:17.20,0:13:18.07,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:13:18.03,0:13:18.07,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}Don't Kill \NYourself
+Dialogue: 0,0:13:18.07,0:13:18.11,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:13:18.07,0:13:18.11,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}Don't Kill \NYourself
+Dialogue: 0,0:13:18.12,0:13:18.16,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:13:18.16,0:13:18.24,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:13:18.24,0:13:18.28,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1\frz12\pos(7,52)\c&H371C0E&}m 0 0 l 137 0 138 48 0 48
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\frz11.64\pos(242,57)}Skill
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\frz12.68\pos(265,90)}Total Obedience
+Dialogue: 0,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\pos(256,205)\frz12.78}(Pet)
+Dialogue: 1,0:14:44.65,0:14:46.28,Menu-7-words-white,SIGN,0000,0000,0000,,{\c&HF8F1F2&\frz11\pos(11,54)}Suzuki\NProfession: Adventurer\NSex: Male
+Dialogue: 0,0:16:36.35,0:16:38.72,Poetry,SIGN,0000,0000,0000,,{\an7\c&H100556&}No Longer \NAllowed in \NAnother World
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\fad(1,1600)\pos(441,56)}Skill
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs20\fad(1,1600)\pos(434,130)}Writing
+Dialogue: 0,0:18:04.73,0:18:08.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(429,232)\fad(1,1600)}(Storyteller)
+Dialogue: 0,0:18:04.73,0:18:09.07,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(112,205)\fad(1,300)}Poison
+Dialogue: 0,0:18:04.73,0:18:09.07,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(102,264)\fad(1,300)}(Calmotin)
+Dialogue: 0,0:19:05.58,0:19:08.12,Poetry,SIGN,0000,0000,0000,,{\an8\bord2\pos(319,11)\3c&HC3D9E2&\c&H000000&\fad(1,300)}Beware of Wildcat
+Dialogue: 0,0:23:36.31,0:23:39.93,Poetry,SIGN,0000,0000,0000,,{\bord2\3c&HEBE9E6&}To Be Continued
+
+ 
